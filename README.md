@@ -13,6 +13,7 @@ Open http://localhost:8080/. Directory URLs resolve to `index.html`, including:
 - `/orbit/`, `/orbit/support/`, and the existing `/orbit/privacy.html`.
 - `/blackbox-audio/`, `/blackbox-audio/support/`, `/blackbox-audio/privacy/`.
 - `/fidget-desktops/snowfall/`, `/fidget-desktops/snowfall/help/`, `/fidget-desktops/snowfall/support/`, `/fidget-desktops/snowfall/privacy/`.
+- `/fidget-desktops/birds/`, `/fidget-desktops/birds/support/`, `/fidget-desktops/birds/privacy/`.
 - `/privacy/` for the website and app privacy overview.
 
 `assets/site.css` controls spacing, typography, light/dark appearance and mobile layouts. Icons are copies of the apps’ existing artwork. Their source repositories remain unchanged.
@@ -40,3 +41,9 @@ The 18 October 2026 product-copy revision leads with interactive snow, buildable
 The app’s Help menu opens `https://gavz.app/fidget-desktops/snowfall/help/`. This guide covers settings, brushing, snowballs/snowmen, robin behaviour, permissions, reset and troubleshooting. Linked from the product and support pages. The Help page and product/support links were verified live over HTTPS on 17 October 2026. The approved-icon addition and the 18 October 2026 settings-copy refresh were committed in `a2d52b3`. Help/support cover Robin visits, Clear spells, Animation smoothness, Settings access via the Dock and Command-Tab while open, and current mouse gestures. The later experience-focused product revision above still needs a commit/push and live verification.
 
 - [ ] After final screenshots and videos are approved, add relevant images and short gesture demonstrations to Help and the product page, using the actual release behaviour. Preserve the readable text guide alongside media.
+
+## Birds release preparation
+
+Fidget Desktops: Birds is free with one optional in-app purchase, Unlock the Family (US$4.99, Family Sharing on). App Store app ID: `6838813764`; add the public store link only after it is released. The product, support and privacy URLs used in App Store Connect are under `/fidget-desktops/birds`. App Review opens the support and privacy pages, so they must be live before submission.
+
+The pages are published but deliberately not linked from the home page until Birds is live: at launch, add a Birds card to the home page and the App Store link and badge to the product page. The icon (`assets/birds.png`) is exported from the app's Icon Composer document; the screenshot and preview in `assets/birds/` are web copies of the approved App Store media (see `media-sources.json`). Birds has no Help page; the app has no Help menu.

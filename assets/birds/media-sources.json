@@ -1,0 +1,50 @@
+{
+  "release": "2026.1",
+  "approvedOn": "2026-11-28",
+  "sourceRepository": "gavz-app/living-desktops",
+  "screenshotSource": "Output/StoreMedia/Birds-2026.1/screenshots/1 Two robins on your desktop.png",
+  "videoSource": "Output/StoreMedia/Birds-2026.1/Birds-App-Store-Preview.mp4",
+  "posterSeconds": 2,
+  "iconSource": "Apps/Birds/AppIcon/Birds.icon (ictool, macOS Default, 512 x 512)",
+  "videoExport": {
+    "codec": "h264",
+    "preset": "slow",
+    "crf": 20,
+    "fastStart": true,
+    "audio": "removed silent track"
+  },
+  "files": [
+    {
+      "file": "birds-desktop-1920.webp",
+      "bytes": 55932,
+      "sha256": "3fa488b2c44005d6b72034ad041797c0ccb1e39604077022362ab191849e96b8",
+      "dimensions": [
+        1920,
+        1200
+      ]
+    },
+    {
+      "file": "birds-desktop-960.webp",
+      "bytes": 24094,
+      "sha256": "af576bc390906c0e3bec6b3a61eec11e0bce4cdb161a8232c2b04b1fb04842dd",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "file": "birds-preview-poster.webp",
+      "bytes": 39196,
+      "sha256": "394cef128267185f71d920b15a382a9606a4da9d88dd07865df20371e7d07b06",
+      "dimensions": [
+        1440,
+        810
+      ]
+    },
+    {
+      "file": "birds-preview.mp4",
+      "bytes": 705269,
+      "sha256": "fbbebd7de80544206d58e6695bb6b4682beb7f7c1fcd44c267d1da204f9ae4bf"
+    }
+  ]
+}
