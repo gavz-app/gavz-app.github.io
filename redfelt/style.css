@@ -132,3 +132,14 @@ em{letter-spacing:-.045em}
 #release-notes ul{color:var(--dim);padding-left:1.2em;margin:0 0 24px}
 #release-notes li{padding-left:.3em;margin-bottom:.65em}
 #release-notes li::marker{color:var(--red)}
+
+#release-notes .store-status{color:var(--dim);margin:18px 0 0;max-width:32ch}
+#release-notes .pill{margin-top:24px}
+#release-notes time{display:inline}
+@media(max-width:600px){
+ nav{gap:12px}
+ nav>a[href="#release-notes"]{display:inline;font-size:13px}
+}
+@media(max-width:380px){
+ nav .pill{font-size:0;gap:0;padding:0;width:38px}
+}
