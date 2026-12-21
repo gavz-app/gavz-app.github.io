@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 160" fill="none">
+<defs>
+  <linearGradient id="felt">
+    <stop stop-color="#ff264a" stop-opacity="0"/>
+    <stop offset=".23" stop-color="#fb284b"/>
+    <stop offset=".58" stop-color="#ff7285"/>
+    <stop offset="1" stop-color="#e3103f" stop-opacity="0"/>
+  </linearGradient>
+  <path id="line" d="M0 56C105 159 203 -23 338 39S502 121 580 40"/>
+  <g id="note" fill="currentColor">
+    <ellipse rx="9" ry="6" transform="rotate(-25)"/>
+    <path d="M7 0v-42" stroke="currentColor" stroke-width="2"/>
+  </g>
+  <filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+  <g id="melody">
+    <use href="#note" x="85" y="120" color="#96223e"/>
+    <use href="#note" x="140" y="89" color="#f93a5b"/>
+    <use href="#note" x="190" y="55" color="#ff617a"/>
+    <path d="M147 47l51-34v8l-51 34zm0 12 51-34v4l-51 34" fill="#ff5269"/>
+    <use href="#note" x="261" y="49" color="#ff8b99"/>
+    <use href="#note" x="331" y="72" color="#ff5269"/>
+    <use href="#note" x="392" y="111" color="#e93354"/>
+    <path d="M338 30l62 39v8l-62-39" fill="#f34160"/>
+    <use href="#note" x="467" y="107" color="#9d1838"/>
+  </g>
+</defs>
+<g stroke="url(#felt)" stroke-width="1.25" opacity=".65">
+  <use href="#line"/><use href="#line" y="12"/><use href="#line" y="24"/><use href="#line" y="36"/><use href="#line" y="48"/>
+</g>
+<use href="#melody" filter="url(#soft)" opacity=".45"/>
+<use href="#melody"/>
+</svg>
