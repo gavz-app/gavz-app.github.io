@@ -126,3 +126,9 @@ em{letter-spacing:-.045em}
 @media(min-width:851px) and (min-aspect-ratio: 19/10){
  video{object-fit:contain}
 }
+
+#release-notes{align-items:start}
+#release-notes small,#release-notes time{color:var(--dim);font-size:14px;font-weight:400;margin-left:12px}
+#release-notes ul{color:var(--dim);padding-left:1.2em;margin:0 0 24px}
+#release-notes li{padding-left:.3em;margin-bottom:.65em}
+#release-notes li::marker{color:var(--red)}
