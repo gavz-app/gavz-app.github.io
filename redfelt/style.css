@@ -76,6 +76,7 @@ details p,.thanks p,.policy p{color:var(--dim);margin-bottom:22px}
 p a{color:white;text-decoration:underline;text-underline-offset:.2em;text-decoration-color:#77616b}
 .thanks{padding:60px 5%;gap:40px;justify-content:space-between;background:radial-gradient(ellipse at 85% 130%,#53122666,transparent 70%),#121115;border-radius:22px}
 .thanks p{max-width:480px;margin:17px 0 0}
+.thanks p+p{margin-top:9px;text-wrap:balance}
 footer{padding:70px 0 36px;color:#aaa9b1;font-size:14px}
 .foot{gap:28px;flex-wrap:wrap}
 .foot span{margin-right:auto}
