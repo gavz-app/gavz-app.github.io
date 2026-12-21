@@ -1,9 +1,74 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title></title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RedFelt — A free MIDI piano for Windows 11</title>
+<meta name="description" content="Turn your Windows desktop into a piano. Play a MIDI keyboard, see chords and watch your notes rise in colour. Free for Windows 11.">
+<link rel="canonical" href="https://gavz-app.github.io/redfelt/">
+<meta property="og:title" content="RedFelt — Your desktop piano">
+<meta property="og:description" content="A free piano and live MIDI visualiser for Windows 11. Hear it play Beethoven’s Moonlight Sonata.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://gavz-app.github.io/redfelt/share.png">
+<meta property="og:url" content="https://gavz-app.github.io/redfelt/">
+<link rel="icon" href="/redfelt/icon.png">
+<link rel="stylesheet" href="/redfelt/style.css">
+<script defer src="/redfelt/player.js"></script>
 </head>
-<body></body>
-</html>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3.8 13C-2 7 6.4-1.6 12 5.7 17.6-1.6 26 7 20.2 13Z"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-9v4"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6-6 6"/></symbol>
+</svg>
+<header class="wrap"><a class="brand" href="/redfelt/"><img src="/redfelt/icon.png" width="34" height="34" alt="">RedFelt</a>
+<nav aria-label="Main"><a href="#features">Features</a><a href="#faq">FAQ</a><a class="pill" href="https://donate.stripe.com/7sY6oz0HMeBE6fS58scEw00"><svg aria-hidden="true"><use href="#heart"/></svg>Leave a tip</a></nav></header>
+<main>
+<section class="hero" aria-labelledby="headline">
+<div class="intro">
+<p class="platform"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" stroke="none" d="M0 0h9v9H0zm11 0h9v9h-9zM0 11h9v9H0zm11 0h9v9h-9z"/></svg>Free for Windows 11</p>
+<h1 id="headline">Your desktop <em>piano.</em></h1>
+<p class="lede">Connect a MIDI keyboard and play. Watch every note rise in colour.</p>
+<div class="actions"><button id="listen" class="pill bright" hidden><svg aria-hidden="true"><use href="#sound"/></svg><span>Play with sound</span></button>
+<a class="availability" href="#release">Coming soon to the Microsoft Store <span aria-hidden="true">↓</span></a></div>
+</div>
+<figure id="performance">
+<div class="stage">
+<video muted playsinline loop controls preload="none" poster="/redfelt/moonlight.jpg" src="/redfelt/presto.mp4" aria-label="RedFelt playing the third movement of Beethoven’s Moonlight Sonata. Coloured notes rise from the piano keys."></video>
+</div>
+<figcaption class="wrap"><button hidden id="play" aria-label="Play demo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 3l15 9-15 9z"/></svg></button>
+<div class="track"><strong>Moonlight Sonata</strong><span>Beethoven · III. Presto agitato</span></div>
+<input hidden type="range" min="0" max="412" step=".1" value="0" aria-label="Demo position">
+<time hidden>0:00 / 6:52</time>
+<button hidden id="volume" aria-label="Unmute"><svg aria-hidden="true"><use href="#mute"/></svg></button>
+<button hidden id="expand" aria-label="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+<a class="fallback" href="/redfelt/presto.mp4">Open demo ↗</a></figcaption>
+</figure>
+</section>
+<section id="features" class="wrap block">
+<div class="copy">
+<p class="tag">Playing with RedFelt</p>
+<h2>See what you <em>play.</em></h2>
+<div id="choices">
+<button aria-pressed="true" data-shot="02-pedal" data-alt="Amber notes with an E minor chord and pedal indicator above a 49-key piano."><strong>Find the chord</strong><span>Press F3 to see chord suggestions and playback time. Add the bass note, individual notes and sustain pedal from the Visuals menu.</span></button>
+<button aria-pressed="false" data-shot="03-aurora" data-alt="Violet and blue trails in Aurora above a 61-key piano."><strong>Make it yours</strong><span>Choose from 25 to 88 keys. Float the piano over your desktop or fill the screen with light in Aurora, Amber or Prism.</span></button>
+<button aria-pressed="false" data-shot="04-playback" data-alt="A MIDI file playing in RedFelt with individual notes and elapsed time displayed."><strong>Play along with a MIDI file</strong><span>Drop a file onto the keys to hear every part on piano. Or press Ctrl+D for all three movements of Moonlight Sonata.</span></button>
+</div></div>
+<figure class="screen"><img src="/redfelt/02-pedal.jpg" width="1200" height="675" alt="Amber notes with an E minor chord and pedal indicator above a 49-key piano." loading="lazy"></figure>
+</section>
+<section id="faq" class="wrap block">
+<div><p class="tag">Getting started</p><h2>Questions<em>?</em></h2></div>
+<div class="answers">
+<details id="release"><summary>Where can I get RedFelt?</summary><p>RedFelt is coming to the Microsoft Store for Windows 11 on x64 and ARM64. The download link will appear here when it’s available.</p></details>
+<details><summary>Do I need a MIDI keyboard?</summary><p>No. Click the piano keys or play with the letter keys on your computer. Use the up and down arrow keys to change octaves and hold the spacebar for sustain.</p></details>
+<details><summary>Can I use my sustain pedal?</summary><p>Yes. Connect the pedal to your MIDI keyboard. RedFelt responds to sustain messages (CC64) and shows a softer trail for notes that keep ringing after you lift your fingers.</p></details>
+<details><summary>Can I play offline?</summary><p>Yes. The piano, visual effects and built-in demo work offline. No account or subscription is needed.</p></details>
+<details><summary>How do I get help?</summary><p><a href="https://github.com/gavz-app/gavz-app.github.io/issues">Ask a question or report a problem on GitHub ↗</a>. Include your Windows version and keyboard model. Reports are public, so leave out private information.</p></details>
+</div>
+</section>
+<section class="wrap thanks"><div><h2>Enjoying <em>RedFelt?</em></h2><p>RedFelt is free. If it’s brought a little music into your day, you’re welcome to leave a small tip.</p></div>
+<a class="pill bright" href="https://donate.stripe.com/7sY6oz0HMeBE6fS58scEw00"><svg aria-hidden="true"><use href="#heart"/></svg>Leave a tip via Stripe</a></section>
+</main>
+<footer class="wrap"><div class="foot"><span>© 2027 Gavin Matthews</span><a href="/redfelt/privacy/">Privacy</a><a href="https://github.com/gavz-app/gavz-app.github.io/issues">Support ↗</a></div>
+<details><summary>Demo credits and licence</summary><p>Ludwig van Beethoven, Piano Sonata No. 14 in C-sharp minor, Op. 27 No. 2, third movement. MIDI © 1998 <a href="https://www.piano-midi.de/">Bernd Krueger</a>, <a href="https://zz85.github.io/midiviz/midis/mond_3.mid">2012 edition</a>. Piano rendering, audio mastering and RedFelt visualisation by Gavin Matthews. The MIDI and adapted performance video are available under <a href="https://creativecommons.org/licenses/by-sa/3.0/de/">CC BY-SA 3.0 Germany</a>. <a href="/redfelt/presto.mp4" download>Download the performance</a>.</p></details></footer>
+</body></html>
