@@ -9,7 +9,7 @@ function update() {
   const audible = running && !film.muted;
   play.setAttribute('aria-label', running ? 'Pause demo' : 'Play demo');
   play.querySelector('path').setAttribute('d', running ? 'M5 4h5v16H5zM14 4h5v16h-5z' : 'M6 3l15 9-15 9z');
-  listen.querySelector('span').textContent = audible ? 'Mute sound' : 'Play with sound';
+  listen.querySelector('span').textContent = audible ? 'Mute sound' : 'Hear the piano';
   listen.querySelector('use').setAttribute('href',audible ? '#mute' : '#sound');
   volume.setAttribute('aria-label',film.muted ? 'Unmute' : 'Mute');
   volume.querySelector('use').setAttribute('href',film.muted ? '#mute' : '#sound');
