@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://gavz-app.github.io/redfelt/">
 <link rel="icon" href="/redfelt/icon.png">
 <link rel="stylesheet" href="/redfelt/style.css?v=2027.1.1">
-<script defer src="/redfelt/player.js?v=3"></script>
+<script defer src="/redfelt/player.js?v=4"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -34,7 +34,10 @@
 </div>
 <figure id="performance">
 <div class="stage">
-<video muted playsinline loop controls preload="none" poster="/redfelt/moonlight.jpg" src="/redfelt/presto.mp4" aria-label="RedFelt playing the third movement of Beethoven’s Moonlight Sonata. Coloured notes rise from the piano keys."></video>
+<video muted playsinline loop controls preload="none" poster="/redfelt/moonlight.jpg" aria-label="RedFelt playing the third movement of Beethoven’s Moonlight Sonata. Coloured notes rise from the piano keys.">
+<source src="/redfelt/presto.webm" type='video/webm; codecs="vp9, opus"'>
+<source src="/redfelt/presto.mp4" type="video/mp4">
+</video>
 </div>
 <figcaption class="wrap"><button hidden id="play" aria-label="Play demo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 3l15 9-15 9z"/></svg></button>
 <div class="track"><strong>Moonlight Sonata</strong><span>Beethoven · III. Presto agitato</span></div>
@@ -92,16 +95,16 @@
 </section>
 <section id="downloads" class="wrap block" aria-labelledby="get">
 <div><p class="tag">Downloads</p><h2 id="get">Get <em>RedFelt.</em></h2>
-<p class="checks"><a href="#release">Which version do I need?</a> · <a href="/redfelt/downloads/2027.1/SHA256SUMS.txt?v=3">SHA-256 checksums</a></p></div>
+<p class="checks"><a href="#release">Which version do I need?</a> · <a href="/redfelt/downloads/2027.1/SHA256SUMS.txt?v=4">SHA-256 checksums</a></p></div>
 <div class="platforms">
 <div><h3>macOS <small>2027.1</small></h3>
 <p>macOS 13 or later · ZIP</p>
 <div class="binaries"><a download href="https://github.com/gavz-app/gavz-app.github.io/releases/download/redfelt-2027.1/RedFelt-2027.1-macOS-arm64.zip" aria-label="Download RedFelt 2027.1 for macOS Apple silicon, 114 KB">Apple silicon <small>114 KB</small><span aria-hidden="true">↓</span></a><a download href="https://github.com/gavz-app/gavz-app.github.io/releases/download/redfelt-2027.1/RedFelt-2027.1-macOS-x86_64.zip" aria-label="Download RedFelt 2027.1 for macOS Intel, 122 KB">Intel <small>122 KB</small><span aria-hidden="true">↓</span></a></div>
 <p>Apple hasn’t notarised RedFelt. You may see a warning the first time you open it. Unzip the download, move RedFelt to Applications and open it. If macOS can’t verify the developer, only continue if you trust this download. In System Settings → Privacy &amp; Security, find RedFelt and choose Open Anyway. <a href="https://support.apple.com/en-us/102445">Read Apple’s guidance ↗</a></p></div>
 <div><h3>Linux <small>2027.1</small></h3>
-<p>X11 or Wayland · TAR.GZ</p>
-<div class="binaries"><a download href="https://github.com/gavz-app/gavz-app.github.io/releases/download/redfelt-2027.1/RedFelt-2027.1-linux-x86_64.tar.gz" aria-label="Download RedFelt 2027.1 for Linux x86-64, 106 KB">x86-64 <small>106 KB</small><span aria-hidden="true">↓</span></a><a download href="https://github.com/gavz-app/gavz-app.github.io/releases/download/redfelt-2027.1/RedFelt-2027.1-linux-arm64.tar.gz" aria-label="Download RedFelt 2027.1 for Linux ARM64, 102 KB">ARM64 <small>102 KB</small><span aria-hidden="true">↓</span></a></div>
-<details><summary>Running RedFelt on Linux</summary><p>Extract the archive, open a terminal in the extracted folder and run <code>./RedFelt</code>. RedFelt uses PipeWire or PulseAudio for sound and ALSA for MIDI. See ReadMe.txt for the desktop launcher and library requirements.</p></details></div>
+<p>X11 or Wayland · ZIP</p>
+<div class="binaries"><a download href="https://github.com/gavz-app/gavz-app.github.io/releases/download/redfelt-2027.1/RedFelt-2027.1-linux-x86_64.zip" aria-label="Download RedFelt 2027.1 for Linux x86-64, 106 KB">x86-64 <small>106 KB</small><span aria-hidden="true">↓</span></a><a download href="https://github.com/gavz-app/gavz-app.github.io/releases/download/redfelt-2027.1/RedFelt-2027.1-linux-arm64.zip" aria-label="Download RedFelt 2027.1 for Linux ARM64, 102 KB">ARM64 <small>102 KB</small><span aria-hidden="true">↓</span></a></div>
+<p>Extract the ZIP and open <code>RedFelt</code>. On first launch, RedFelt copies itself to <code>~/.local/bin/RedFelt</code> and adds a launcher to Applications for your account. You can then delete the downloaded copy. If it won’t open, run <code>chmod +x RedFelt</code> and <code>./RedFelt</code> in the folder where you extracted it.</p></div>
 <div><h3>Windows 11 <small>2027.0</small></h3>
 <p>Coming soon to the <a href="https://apps.microsoft.com/detail/9P3FGMW84FGD">Microsoft Store ↗</a> for x64 and ARM64. The link will work once RedFelt is published.</p></div>
 </div>

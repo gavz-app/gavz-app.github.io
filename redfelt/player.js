@@ -45,7 +45,9 @@ film.onclick = toggle;
 seek.oninput = () => { heard = true; film.currentTime = Number(seek.value); progress(); };
 for (const name of ['play','pause','volumechange']) film.addEventListener(name,update);
 for (const name of ['timeupdate','loadedmetadata']) film.addEventListener(name,progress);
-film.addEventListener('error',()=>{ link.hidden=false; });
+function showFallback() { link.hidden = false; }
+film.addEventListener('error', showFallback);
+film.querySelector('source:last-of-type')?.addEventListener('error', showFallback);
 film.controls = false;
 film.muted = true;
 link.hidden = true;

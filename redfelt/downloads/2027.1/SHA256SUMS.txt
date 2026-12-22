@@ -1,4 +1,4 @@
-e4781c93c855a4d964b61498fbaa7bccdc59de02dd1055bff2a6bfcd7c31ed7e  RedFelt-2027.1-linux-arm64.tar.gz
-ba0c4d6373161b6e23270c384820e629da24ce54bab1b10208e0507e0c12fa58  RedFelt-2027.1-linux-x86_64.tar.gz
+be253a9fe6ae72ec6e2e7d640d1859a8ffb67679e1f114d0f301a9c0aba2adbe  RedFelt-2027.1-linux-arm64.zip
+307a36321480186162ed9c2b8d5bb31cd5a50334dcbe846d67b118b4c3e4eaeb  RedFelt-2027.1-linux-x86_64.zip
 1cddf8c9d0e64710eccdd09a0eb484335cdef9af07d1f1dfc24beb87f81b33af  RedFelt-2027.1-macOS-arm64.zip
 228b97670b6185f79fd082e61a5b0b0ba54b6f53fd2eeb10b0280f1cd5edce63  RedFelt-2027.1-macOS-x86_64.zip
