@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RedFelt — A free MIDI piano for Windows 11</title>
-<meta name="description" content="Turn your Windows desktop into a piano. Play a MIDI keyboard, see chords and watch your notes rise in colour. Free for Windows 11.">
+<title>RedFelt — A free MIDI piano for macOS, Linux and Windows</title>
+<meta name="description" content="Turn your desktop into a piano. Play a MIDI keyboard, see chords and watch your notes rise in colour. Free for macOS and Linux. Coming soon to Windows 11.">
 <link rel="canonical" href="https://gavz-app.github.io/redfelt/">
 <meta property="og:title" content="RedFelt — Your desktop piano">
-<meta property="og:description" content="A free piano and live MIDI visualiser for Windows 11. Hear it play Beethoven’s Moonlight Sonata.">
+<meta property="og:description" content="A free piano and live MIDI visualiser for macOS and Linux. Hear it play Beethoven’s Moonlight Sonata.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://gavz-app.github.io/redfelt/share.png">
 <meta property="og:url" content="https://gavz-app.github.io/redfelt/">
 <link rel="icon" href="/redfelt/icon.png">
-<link rel="stylesheet" href="/redfelt/style.css">
-<script defer src="/redfelt/player.js?v=2"></script>
+<link rel="stylesheet" href="/redfelt/style.css?v=2027.1">
+<script defer src="/redfelt/player.js?v=3"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -22,15 +22,15 @@
 <symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6-6 6"/></symbol>
 </svg>
 <header class="wrap"><a class="brand" href="/redfelt/"><img src="/redfelt/icon.png" width="34" height="34" alt="">RedFelt</a>
-<nav aria-label="Main"><a href="#features">Features</a><a href="#faq">FAQ</a><a href="#release-notes">Download</a><a class="pill" href="https://donate.stripe.com/7sY6oz0HMeBE6fS58scEw00"><svg aria-hidden="true"><use href="#heart"/></svg>Leave a tip</a></nav></header>
+<nav aria-label="Main"><a href="#features">Features</a><a href="#faq">FAQ</a><a href="#downloads">Download</a><a class="pill" href="https://donate.stripe.com/7sY6oz0HMeBE6fS58scEw00"><svg aria-hidden="true"><use href="#heart"/></svg>Leave a tip</a></nav></header>
 <main>
 <section class="hero" aria-labelledby="headline">
 <div class="intro">
-<p class="platform"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" stroke="none" d="M0 0h9v9H0zm11 0h9v9h-9zM0 11h9v9H0zm11 0h9v9h-9z"/></svg>Free for Windows 11</p>
+<p class="platform">Free for macOS and Linux</p>
 <h1 id="headline">Your desktop <em>piano.</em></h1>
 <p class="lede">Connect a MIDI keyboard and play. Watch every note rise in colour.</p>
 <div class="actions"><button id="listen" class="pill bright" hidden><svg aria-hidden="true"><use href="#sound"/></svg><span>Hear the piano</span></button>
-<a class="availability" href="https://apps.microsoft.com/detail/9P3FGMW84FGD">RedFelt on Microsoft Store <span aria-hidden="true">↗</span></a></div>
+<a class="availability pill" href="#downloads">Download RedFelt <span aria-hidden="true">↓</span></a></div>
 </div>
 <figure id="performance">
 <div class="stage">
@@ -69,32 +69,60 @@
 <div id="choices">
 <button aria-pressed="true" data-shot="02-pedal" data-alt="Amber notes with an E minor chord and pedal indicator above a 49-key piano."><strong>Show the chord display</strong><span>Press F3 to see chord suggestions and playback time. Add the bass note, individual notes and sustain pedal from the Visuals menu.</span></button>
 <button aria-pressed="false" data-shot="03-aurora" data-alt="Violet and blue trails in Aurora above a 61-key piano."><strong>Try a different colour</strong><span>Choose 25 to 88 keys. Press F2 to cycle through Aurora, Amber and Prism, or F11 to go fullscreen.</span></button>
-<button aria-pressed="false" data-shot="04-playback" data-alt="A MIDI file playing in RedFelt with individual notes and elapsed time displayed."><strong>Play along with a MIDI file</strong><span>Drop a MIDI file onto the keys or press Ctrl+O. RedFelt plays every part on piano. Try Ctrl+D for Moonlight Sonata.</span></button>
+<button aria-pressed="false" data-shot="04-playback" data-alt="A MIDI file playing in RedFelt with individual notes and elapsed time displayed."><strong>Play along with a MIDI file</strong><span>Drop a MIDI file onto the keys or press Ctrl+O (⌘O on Mac). RedFelt plays every part on piano. Try Ctrl+D (⌘D on Mac) for Moonlight Sonata.</span></button>
 </div></div>
 <figure class="screen"><img src="/redfelt/02-pedal.jpg" width="1200" height="675" alt="Amber notes with an E minor chord and pedal indicator above a 49-key piano." loading="lazy"></figure>
 </section>
 <section class="wrap essentials" aria-label="RedFelt at a glance">
-<div><h3>Under <em>150 KB</em></h3><p>One executable. An entire piano, a live visualiser and all three movements of Beethoven’s <i>Moonlight Sonata</i>.</p></div>
-<div><h3>Works <em>offline.</em></h3><p>Your music stays on your PC. Play without an account or an internet connection.</p></div>
+<div><h3>Under <em>200 KB</em></h3><p>Each Mac and Linux download includes the piano, live visualiser and all three movements of Beethoven’s <i>Moonlight Sonata</i>.</p></div>
+<div><h3>Works <em>offline.</em></h3><p>Your music stays on your computer. Play without an account or an internet connection.</p></div>
 <div><h3>Free. <em>Forever.</em></h3><p>Every feature is yours from the first note. No ads, tracking or subscriptions.</p></div>
 </section>
 <section id="faq" class="wrap block">
 <div><p class="tag">Getting started</p><h2>Questions<em>?</em></h2></div>
 <div class="answers">
-<details id="release"><summary>Where can I get RedFelt?</summary><p>You’ll find RedFelt on the <a href="https://apps.microsoft.com/detail/9P3FGMW84FGD">Microsoft Store</a> for Windows 11 on Intel and AMD (x64) and ARM64 PCs. The download is free.</p></details>
+<details id="release"><summary>Which download should I choose?</summary><p>On a Mac, open the Apple menu and choose About This Mac. If you see an Apple chip, choose Apple silicon. If you see an Intel processor, choose Intel.</p>
+<p>On Linux, run <code>uname -m</code> in a terminal. Choose x86-64 for <code>x86_64</code> or ARM64 for <code>aarch64</code>.</p>
+<p><a href="#downloads">See all downloads</a>. Windows 11 support is coming to the Microsoft Store for x64 and ARM64 PCs.</p></details>
 <details><summary>Do I need a MIDI keyboard?</summary><p>No. Click the piano keys or play with the letter keys on your computer. Use the up and down arrow keys to change octaves and hold the spacebar for sustain.</p></details>
 <details><summary>Can I use my sustain pedal?</summary><p>Yes. Connect the pedal to your MIDI keyboard. RedFelt responds to sustain messages (CC64) and shows a softer trail for notes that keep ringing after you lift your fingers.</p></details>
 <details><summary>Can I play offline?</summary><p>Yes. The piano, visual effects and built-in demo work offline. No account or subscription is needed.</p></details>
-<details><summary>How do I get help?</summary><p><a href="https://github.com/gavz-app/gavz-app.github.io/issues">Ask a question or report a problem on GitHub ↗</a>. Include your Windows version and keyboard model. Reports are public, so leave out private information.</p></details>
+<details><summary>How do I get help?</summary><p><a href="https://github.com/gavz-app/gavz-app.github.io/issues">Ask a question or report a problem on GitHub ↗</a>. Include your operating system version and keyboard model. Reports are public, so leave out private information.</p></details>
+</div>
+</section>
+<section id="downloads" class="wrap block" aria-labelledby="get">
+<div><p class="tag">Downloads</p><h2 id="get">Get <em>RedFelt.</em></h2>
+<p class="intro-copy">Each download includes the piano and six MIDI pieces to play along with.</p>
+<p class="checks"><a href="#release">Which version do I need?</a> · <a href="/redfelt/downloads/2027.1/SHA256SUMS.txt">SHA-256 checksums</a></p></div>
+<div class="platforms">
+<div><h3>macOS <small>2027.1</small></h3>
+<p>macOS 13 or later · ZIP</p>
+<div class="binaries"><a download href="/redfelt/downloads/2027.1/RedFelt-2027.1-macOS-arm64.zip" aria-label="Download RedFelt 2027.1 for macOS Apple silicon, 127 KB">Apple silicon <small>127 KB</small><span aria-hidden="true">↓</span></a><a download href="/redfelt/downloads/2027.1/RedFelt-2027.1-macOS-x86_64.zip" aria-label="Download RedFelt 2027.1 for macOS Intel, 135 KB">Intel <small>135 KB</small><span aria-hidden="true">↓</span></a></div>
+<p>Apple hasn’t notarised RedFelt. You may see a warning the first time you open it.</p>
+<details><summary>Opening RedFelt on a Mac</summary><p>Unzip the download, move RedFelt to Applications and open it. If macOS can’t verify the developer, only continue if you trust this download. In System Settings → Privacy &amp; Security, find RedFelt and choose Open Anyway. <a href="https://support.apple.com/en-us/102445">Read Apple’s guidance ↗</a></p></details></div>
+<div><h3>Linux <small>2027.1</small></h3>
+<p>X11 or Wayland · TAR.GZ</p>
+<div class="binaries"><a download href="/redfelt/downloads/2027.1/RedFelt-2027.1-linux-x86_64.tar.gz" aria-label="Download RedFelt 2027.1 for Linux x86-64, 131 KB">x86-64 <small>131 KB</small><span aria-hidden="true">↓</span></a><a download href="/redfelt/downloads/2027.1/RedFelt-2027.1-linux-arm64.tar.gz" aria-label="Download RedFelt 2027.1 for Linux ARM64, 127 KB">ARM64 <small>127 KB</small><span aria-hidden="true">↓</span></a></div>
+<details><summary>Running RedFelt on Linux</summary><p>Extract the archive, open a terminal in the extracted folder and run <code>./RedFelt</code>. RedFelt uses PipeWire or PulseAudio for sound and ALSA for MIDI. See ReadMe.txt for the desktop launcher and library requirements.</p></details></div>
+<div><h3>Windows 11 <small>2027.0</small></h3>
+<p>Coming soon to the <a href="https://apps.microsoft.com/detail/9P3FGMW84FGD">Microsoft Store ↗</a> for x64 and ARM64. The link will work once RedFelt is published.</p></div>
 </div>
 </section>
 <section id="release-notes" class="wrap block">
-<div><p class="tag">Release notes</p><h2>What’s <em>new?</em></h2>
-<a class="pill bright" href="https://apps.microsoft.com/detail/9P3FGMW84FGD">Download from Microsoft Store <span aria-hidden="true">↗</span></a>
-<p class="store-status">Coming soon. The Store link will work once RedFelt is published.</p>
-</div>
+<div><p class="tag">Release notes</p><h2>What’s <em>new?</em></h2></div>
 <div class="answers">
-<details open><summary><span>RedFelt 2027.0 <small>Upcoming</small></span></summary>
+<details open><summary><span>RedFelt 2027.1 <small>macOS and Linux · 22 December 2026</small></span></summary>
+<ul>
+<li>Play a velocity-sensitive MIDI keyboard with a sustain pedal, or use your computer keyboard or mouse.</li>
+<li>Choose one of seven layouts from 25 to 88 keys. Drag any edge or corner to resize the piano while keeping the keys in proportion.</li>
+<li>Go fullscreen with the piano centred at the bottom, leaving room above for the visualiser.</li>
+<li>Watch notes rise in Aurora, Amber or Prism. Softer trails show which notes the pedal is holding.</li>
+<li>Press F3 for chord suggestions and playback time. Add the bass note, individual notes and pedal state from the Visuals menu.</li>
+<li>Open a MIDI file or drop it onto the keys. Play along with six included pieces or hear Beethoven’s <i>Moonlight Sonata</i> in full or one movement at a time.</li>
+<li>Start RedFelt at sign-in, let it hide when idle and wake it by connecting a MIDI keyboard or playing a note. On Linux, hiding requires a system tray.</li>
+<li>Choose a native build for Apple silicon or Intel on macOS, or x86-64 or ARM64 on Linux.</li>
+</ul></details>
+<details><summary><span>RedFelt 2027.0 <small>Windows 11 · Upcoming</small></span></summary>
 <ul>
 <li>Play with a MIDI keyboard and sustain pedal, or use your computer keyboard or mouse.</li>
 <li>Choose from 25 to 88 keys. Move the piano anywhere on your desktop or go fullscreen.</li>

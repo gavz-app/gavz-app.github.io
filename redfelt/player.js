@@ -73,5 +73,5 @@ for (const button of document.querySelectorAll('#choices button')) {
     if (matchMedia('(max-width:850px)').matches) shot.scrollIntoView({block:'nearest'});
   };
 }
-one('.availability').onclick = () => { one('#release').open = true; };
+one('.checks a').onclick = () => { one('#release').open = true; };
 if (location.hash === '#release') one('#release').open = true;
